@@ -1,0 +1,4 @@
+Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Pelvis, Female v1.3." https://doi.org/10.48539/HBM853.VCFM.778. Accessed on June 15, 2024.
+https://lod.humanatlas.io/ref-organ/pelvis-female/v1.3/
+
+CC BY 4.0. Importação, organização e materiais adaptados. https://creativecommons.org/licenses/by/4.0/

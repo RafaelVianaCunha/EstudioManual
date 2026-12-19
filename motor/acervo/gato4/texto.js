@@ -1,0 +1,1 @@
+export function overlay(ctx,t,c,d){if(d.pintar){ctx.save();d.pintar(ctx,c);ctx.restore()}}

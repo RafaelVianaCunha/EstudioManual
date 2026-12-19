@@ -1,0 +1,2680 @@
+{
+  "bronq2": {
+    "theme": "Caminho do ar",
+    "cover": [
+      "A TOSSE PAROU.",
+      "E O MILHO?",
+      19.901
+    ],
+    "shots": [
+      [
+        0,
+        2.719,
+        "Criança após um acesso de tosse"
+      ],
+      [
+        2.719,
+        6.873,
+        "Pedido de ajuda"
+      ],
+      [
+        6.873,
+        8.849,
+        "Respiração da criança"
+      ],
+      [
+        8.849,
+        12.379,
+        "Chegada à unidade de saúde"
+      ],
+      [
+        12.379,
+        21.208,
+        "Milho nos brônquios"
+      ],
+      [
+        21.208,
+        22.587,
+        "Alimento na colher"
+      ],
+      [
+        22.587,
+        42.216,
+        "Vista interna da garganta"
+      ],
+      [
+        42.216,
+        46.016,
+        "Ação da tosse"
+      ],
+      [
+        46.016,
+        49.225,
+        "Dedo em primeiro plano"
+      ],
+      [
+        49.225,
+        56.373,
+        "Equipe de socorro"
+      ],
+      [
+        56.373,
+        63.631,
+        "Viagem pela via aérea"
+      ],
+      [
+        63.631,
+        71.117,
+        "Pulmões e via respiratória"
+      ],
+      [
+        71.117,
+        83.192,
+        "Imagem de raio X"
+      ],
+      [
+        83.192,
+        86.794,
+        "Passagem das horas"
+      ],
+      [
+        86.794,
+        91.154,
+        "Câmera de exame"
+      ],
+      [
+        91.154,
+        98.728,
+        "Vista interna do brônquio"
+      ],
+      [
+        98.728,
+        100.977,
+        "Objeto no brônquio"
+      ],
+      [
+        100.977,
+        105.185,
+        "Criança tosse"
+      ],
+      [
+        105.185,
+        108.678,
+        "Alimentos secos"
+      ],
+      [
+        108.678,
+        112.14,
+        "Uva na mão"
+      ],
+      [
+        112.14,
+        113.317,
+        "Brônquios obstruídos"
+      ],
+      [
+        113.317,
+        117.616,
+        "Busca de atendimento"
+      ],
+      [
+        117.616,
+        120,
+        "Encerramento da tosse"
+      ]
+    ]
+  },
+  "sol2": {
+    "theme": "Pele e sol",
+    "cover": [
+      "QUAL BRAÇO",
+      "SOFREU DANO?",
+      0.86
+    ],
+    "shots": [
+      [
+        0,
+        14.304,
+        "Dois braços após exposição"
+      ],
+      [
+        14.304,
+        17.88,
+        "Mudança de horário"
+      ],
+      [
+        17.88,
+        22.568,
+        "Pele em reconstrução"
+      ],
+      [
+        22.568,
+        28.299,
+        "Corte da pele"
+      ],
+      [
+        28.299,
+        34.374,
+        "Sangue nos vasos"
+      ],
+      [
+        34.374,
+        36.964,
+        "Sensação de ardência"
+      ],
+      [
+        36.964,
+        41.232,
+        "Braços lado a lado"
+      ],
+      [
+        41.232,
+        48.311,
+        "Melanina na pele"
+      ],
+      [
+        48.311,
+        67.846,
+        "Pigmentação celular"
+      ],
+      [
+        67.846,
+        76.124,
+        "Hélice de DNA"
+      ],
+      [
+        76.124,
+        82.288,
+        "Comparação dos braços"
+      ],
+      [
+        82.288,
+        91.484,
+        "Cabine de bronzeamento"
+      ],
+      [
+        91.484,
+        94.927,
+        "Creme na pele"
+      ],
+      [
+        94.927,
+        101.582,
+        "Camadas da pele"
+      ],
+      [
+        101.582,
+        105.165,
+        "Exposição na praia"
+      ],
+      [
+        105.165,
+        112.763,
+        "Frasco e camiseta"
+      ],
+      [
+        112.763,
+        120,
+        "Retorno aos braços"
+      ]
+    ]
+  },
+  "gato2": {
+    "theme": "Pele e animais",
+    "cover": [
+      "ESPOROTRICOSE",
+      "Qual transmite?",
+      0.54
+    ],
+    "shots": [
+      [
+        0,
+        7.348,
+        "Gato e espinho"
+      ],
+      [
+        7.348,
+        17.116,
+        "Lesão no braço"
+      ],
+      [
+        17.116,
+        20.856,
+        "Atendimento clínico"
+      ],
+      [
+        20.856,
+        25.824,
+        "Ferimento em corte"
+      ],
+      [
+        25.824,
+        30.252,
+        "Planta e jardim"
+      ],
+      [
+        30.252,
+        34.017,
+        "Detalhe do ferimento"
+      ],
+      [
+        34.017,
+        43.569,
+        "Sinais na pele"
+      ],
+      [
+        43.569,
+        47.138,
+        "Ferimento de perto"
+      ],
+      [
+        47.138,
+        60.341,
+        "Evolução no braço"
+      ],
+      [
+        60.341,
+        81.063,
+        "Vasos linfáticos"
+      ],
+      [
+        81.063,
+        85.182,
+        "Fotografia da lesão"
+      ],
+      [
+        85.182,
+        91.489,
+        "Consulta médica"
+      ],
+      [
+        91.489,
+        96.693,
+        "Sinais para observar"
+      ],
+      [
+        96.693,
+        101.009,
+        "Abrigo de animais"
+      ],
+      [
+        101.009,
+        106.601,
+        "Na clínica"
+      ],
+      [
+        106.601,
+        112.571,
+        "Calendário em meses"
+      ],
+      [
+        112.571,
+        116.667,
+        "Jardim e proteção"
+      ],
+      [
+        116.667,
+        120,
+        "Gato ou espinho"
+      ]
+    ]
+  },
+  "fio2": {
+    "theme": "Cabelo",
+    "cover": [
+      "PIOLHOS",
+      "POR QUE VOLTAM?",
+      0.21
+    ],
+    "shots": [
+      [
+        0,
+        19.02,
+        "Piolho e lêndea no fio"
+      ],
+      [
+        19.02,
+        27.055,
+        "Comparação no cabelo"
+      ],
+      [
+        27.055,
+        36.596,
+        "Pata do piolho"
+      ],
+      [
+        36.596,
+        48.625,
+        "Alimentação do piolho"
+      ],
+      [
+        48.625,
+        55.439,
+        "Crianças juntas"
+      ],
+      [
+        55.439,
+        61.461,
+        "Lente de aumento"
+      ],
+      [
+        61.461,
+        67.732,
+        "Comparação das lêndeas"
+      ],
+      [
+        67.732,
+        70.215,
+        "Contato entre crianças"
+      ],
+      [
+        70.215,
+        79.377,
+        "Cabelo encostando em outro cabelo"
+      ],
+      [
+        79.377,
+        85.067,
+        "Crianças em cena"
+      ],
+      [
+        85.067,
+        91.215,
+        "Inspeção do couro cabeludo"
+      ],
+      [
+        91.215,
+        93.956,
+        "Duas crianças"
+      ],
+      [
+        93.956,
+        97.809,
+        "Exame dos fios"
+      ],
+      [
+        97.809,
+        99.927,
+        "Crianças em contato"
+      ],
+      [
+        99.927,
+        106.541,
+        "Pente fino nos fios"
+      ],
+      [
+        106.541,
+        111.167,
+        "Alerta no tratamento"
+      ],
+      [
+        111.167,
+        120,
+        "Piolho no cabelo"
+      ]
+    ]
+  },
+  "sinal2": {
+    "theme": "Fome e saciedade",
+    "cover": [
+      "RETATRUTIDA",
+      "E A FOME?",
+      1.35
+    ],
+    "shots": [
+      [
+        0,
+        4.931,
+        "Estômago e cérebro"
+      ],
+      [
+        4.931,
+        7.171,
+        "Aplicação com caneta"
+      ],
+      [
+        7.171,
+        9.409,
+        "Receptores em detalhe"
+      ],
+      [
+        9.409,
+        22.883,
+        "Comida na mesa"
+      ],
+      [
+        22.883,
+        35.717,
+        "Processo da digestão"
+      ],
+      [
+        35.717,
+        41.97,
+        "Vista do intestino"
+      ],
+      [
+        41.97,
+        49.516,
+        "Sinal para o cérebro"
+      ],
+      [
+        49.516,
+        60.289,
+        "Prato na mesa"
+      ],
+      [
+        60.289,
+        66.413,
+        "Estômago e cérebro em ação"
+      ],
+      [
+        66.413,
+        83.108,
+        "Ligações aos receptores"
+      ],
+      [
+        83.108,
+        102.238,
+        "Participantes de estudo"
+      ],
+      [
+        102.238,
+        109.836,
+        "Estômago em movimento"
+      ],
+      [
+        109.836,
+        112.473,
+        "Oferta de produto"
+      ],
+      [
+        112.473,
+        117.103,
+        "Caneta de injeção"
+      ],
+      [
+        117.103,
+        120,
+        "Produto em destaque"
+      ]
+    ]
+  },
+  "vac2": {
+    "theme": "Imunização",
+    "cover": [
+      "VACINA DA MPOX",
+      "Dá tempo?",
+      1.46
+    ],
+    "shots": [
+      [
+        0,
+        3.891,
+        "Despertador e vacina"
+      ],
+      [
+        3.891,
+        6.717,
+        "Unidade de saúde"
+      ],
+      [
+        6.717,
+        13.523,
+        "Uma mensagem no celular"
+      ],
+      [
+        13.523,
+        16.459,
+        "Encontro na rua"
+      ],
+      [
+        16.459,
+        21.1,
+        "Contato com a pele"
+      ],
+      [
+        21.1,
+        25.531,
+        "Pessoas próximas"
+      ],
+      [
+        25.531,
+        28.575,
+        "Detalhe da boca"
+      ],
+      [
+        28.575,
+        31.386,
+        "Toalha e contato"
+      ],
+      [
+        31.386,
+        35.951,
+        "Conversa com a equipe"
+      ],
+      [
+        35.951,
+        47.415,
+        "Avaliação em consulta"
+      ],
+      [
+        47.415,
+        49.492,
+        "Consulta e orientação"
+      ],
+      [
+        49.492,
+        61.757,
+        "Dias marcados no calendário"
+      ],
+      [
+        61.757,
+        64.599,
+        "Frasco de vacina"
+      ],
+      [
+        64.599,
+        68.281,
+        "Interior da circulação"
+      ],
+      [
+        68.281,
+        75.445,
+        "Comparação de partículas"
+      ],
+      [
+        75.445,
+        82.216,
+        "Resposta de defesa"
+      ],
+      [
+        82.216,
+        86.165,
+        "Ampulheta"
+      ],
+      [
+        86.165,
+        91.129,
+        "Profissional em consulta"
+      ],
+      [
+        91.129,
+        99.172,
+        "Dias de observação"
+      ],
+      [
+        99.172,
+        103.702,
+        "Alteração na pele"
+      ],
+      [
+        103.702,
+        106.158,
+        "Entrada da unidade"
+      ],
+      [
+        106.158,
+        109.46,
+        "Deslocamento na rua"
+      ],
+      [
+        109.46,
+        112.468,
+        "Detalhe de contato"
+      ],
+      [
+        112.468,
+        120,
+        "Mensagem e avião de papel"
+      ]
+    ]
+  },
+  "bronq3": {
+    "theme": "Respiração e socorro",
+    "cover": [
+      "UM GRÃO DE MILHO",
+      "COMO FOI PARAR AQUI?",
+      45.91
+    ],
+    "duration": 79.6,
+    "shots": [
+      [
+        0,
+        1.458,
+        "Criança e grão de milho"
+      ],
+      [
+        1.459,
+        3.392,
+        "Avião em viagem"
+      ],
+      [
+        3.393,
+        10.485,
+        "Criança antes do engasgo"
+      ],
+      [
+        10.486,
+        28.133,
+        "Garganta e via respiratória"
+      ],
+      [
+        28.134,
+        33.699,
+        "Busca de atendimento"
+      ],
+      [
+        33.7,
+        39.098,
+        "Investigação da causa"
+      ],
+      [
+        39.099,
+        45.988,
+        "Brônquios em corte"
+      ],
+      [
+        45.989,
+        55.894,
+        "Radiografia do tórax"
+      ],
+      [
+        55.895,
+        58.615,
+        "Tempo passando"
+      ],
+      [
+        58.616,
+        60.414,
+        "Transporte aéreo"
+      ],
+      [
+        60.415,
+        64.504,
+        "Câmera na via aérea"
+      ],
+      [
+        64.505,
+        70.901,
+        "Visão interna dos brônquios"
+      ],
+      [
+        70.902,
+        79.599,
+        "Retorno à criança"
+      ]
+    ]
+  },
+  "gato3": {
+    "theme": "Animais e jardim",
+    "cover": [
+      "GATO E ROSA",
+      "O QUE TÊM EM COMUM?",
+      0.54
+    ],
+    "duration": 107.6667,
+    "shots": [
+      [
+        0,
+        8.011,
+        "Gato e rosa em comparação"
+      ],
+      [
+        8.012,
+        17.054,
+        "Marcas no braço"
+      ],
+      [
+        17.055,
+        20.582,
+        "Clínica veterinária"
+      ],
+      [
+        20.583,
+        25.252,
+        "Ferimento na pele em corte"
+      ],
+      [
+        25.253,
+        28.135,
+        "Rosa no jardim"
+      ],
+      [
+        28.136,
+        30.658,
+        "Detalhe do ferimento"
+      ],
+      [
+        30.659,
+        36.174,
+        "Sinais na pele do gato"
+      ],
+      [
+        36.175,
+        39.953,
+        "Colônia de fungos"
+      ],
+      [
+        39.954,
+        50.588,
+        "Ferida no antebraço"
+      ],
+      [
+        50.589,
+        67.388,
+        "Vasos linfáticos"
+      ],
+      [
+        67.389,
+        77.059,
+        "Corte da articulação do joelho"
+      ],
+      [
+        77.06,
+        80.943,
+        "Foto da lesão"
+      ],
+      [
+        80.944,
+        85.514,
+        "Vaso com planta"
+      ],
+      [
+        85.515,
+        91.26,
+        "Meses no calendário"
+      ],
+      [
+        91.261,
+        93.947,
+        "Sinais no animal"
+      ],
+      [
+        93.948,
+        95.929,
+        "Gato no cesto"
+      ],
+      [
+        95.93,
+        100.414,
+        "Atendimento na clínica"
+      ],
+      [
+        100.415,
+        103.938,
+        "Detalhe da planta"
+      ],
+      [
+        103.939,
+        107.6657,
+        "Retomada do gato e da rosa"
+      ]
+    ]
+  },
+  "fio3": {
+    "theme": "Piolho e contato",
+    "cover": [
+      "PIOLHOS",
+      "POR QUE VOLTAM?",
+      0.21
+    ],
+    "duration": 77.9,
+    "shots": [
+      [
+        0,
+        12.224,
+        "Ovo de piolho no fio"
+      ],
+      [
+        12.225,
+        15.574,
+        "Comparação de achados no cabelo"
+      ],
+      [
+        15.575,
+        21.384,
+        "Crianças próximas"
+      ],
+      [
+        21.385,
+        24.816,
+        "Piolho se desloca entre os cabelos"
+      ],
+      [
+        24.817,
+        29.368,
+        "Pata do piolho segura o fio"
+      ],
+      [
+        29.369,
+        35.217,
+        "Crianças brincam"
+      ],
+      [
+        35.218,
+        38.296,
+        "Piolho passa para outro cabelo"
+      ],
+      [
+        38.297,
+        40.505,
+        "Crianças em grupo"
+      ],
+      [
+        40.506,
+        45.459,
+        "Lente sobre o cabelo"
+      ],
+      [
+        45.46,
+        51.543,
+        "Crianças e bolhas de espuma"
+      ],
+      [
+        51.544,
+        54.883,
+        "Exame da cabeça"
+      ],
+      [
+        54.884,
+        56.91,
+        "Cabeça com coque vista por trás"
+      ],
+      [
+        56.911,
+        60.435,
+        "Lupa com um piolho"
+      ],
+      [
+        60.436,
+        62.12,
+        "Calendário da inspeção"
+      ],
+      [
+        62.121,
+        66.506,
+        "Piolho e os dentes do pente fino"
+      ],
+      [
+        66.507,
+        70.667,
+        "Frasco sinalizado com piolho"
+      ],
+      [
+        70.668,
+        77.899,
+        "Retomada do fio em detalhe"
+      ]
+    ]
+  },
+  "sinal3": {
+    "theme": "Fome e saciedade",
+    "cover": [
+      "A CANETA",
+      "TIRA A FOME?",
+      0.94
+    ],
+    "duration": 71.4333,
+    "shots": [
+      [
+        0,
+        3.89,
+        "Pessoa à mesa"
+      ],
+      [
+        3.891,
+        11.733,
+        "Comida dentro do estômago em corte"
+      ],
+      [
+        11.734,
+        15.59,
+        "Estudo clínico"
+      ],
+      [
+        15.591,
+        20.02,
+        "Conteúdo no estômago"
+      ],
+      [
+        20.021,
+        26.112,
+        "Resultados de estudo"
+      ],
+      [
+        26.113,
+        29.586,
+        "Intestino e cérebro conectados"
+      ],
+      [
+        29.587,
+        34.178,
+        "Intestino em detalhe"
+      ],
+      [
+        34.179,
+        36.638,
+        "Cérebro em detalhe"
+      ],
+      [
+        36.639,
+        44.148,
+        "Receptores celulares"
+      ],
+      [
+        44.149,
+        45.881,
+        "Volta à mesa"
+      ],
+      [
+        45.882,
+        48.679,
+        "Cérebro em 3D"
+      ],
+      [
+        48.68,
+        51.457,
+        "Apetite na refeição"
+      ],
+      [
+        51.458,
+        55.36,
+        "Variação do peso"
+      ],
+      [
+        55.361,
+        58.754,
+        "Sinal do intestino ao cérebro"
+      ],
+      [
+        58.755,
+        67.845,
+        "Estômago isolado em 3D"
+      ],
+      [
+        67.846,
+        71.4323,
+        "Lista de verificação"
+      ]
+    ]
+  },
+  "vac3": {
+    "theme": "Vacina e acesso",
+    "cover": [
+      "VACINA DA MPOX",
+      "E se o posto não tiver?",
+      1.46
+    ],
+    "duration": 91.4333,
+    "shots": [
+      [
+        0,
+        3.989,
+        "Relógio e vacina"
+      ],
+      [
+        3.99,
+        7.193,
+        "Fachada da unidade de saúde"
+      ],
+      [
+        7.194,
+        17.108,
+        "Rede de atendimento"
+      ],
+      [
+        17.109,
+        25.35,
+        "Mensagem no celular"
+      ],
+      [
+        25.351,
+        27.991,
+        "Caminho até a unidade"
+      ],
+      [
+        27.992,
+        31.129,
+        "Dedo em contato direto com uma lesão"
+      ],
+      [
+        31.13,
+        34.499,
+        "Consulta sobre a exposição"
+      ],
+      [
+        34.5,
+        37.5,
+        "Conversa com profissional de saúde"
+      ],
+      [
+        37.501,
+        49.415,
+        "Agenda e prazos"
+      ],
+      [
+        49.416,
+        50.906,
+        "Frasco da vacina de mpox"
+      ],
+      [
+        50.907,
+        54.387,
+        "Partícula entre hemácias"
+      ],
+      [
+        54.388,
+        60.393,
+        "Partícula em rotação"
+      ],
+      [
+        60.394,
+        65.66,
+        "Resposta imune à superfície do vírus"
+      ],
+      [
+        65.661,
+        67.105,
+        "Tempo na ampulheta"
+      ],
+      [
+        67.106,
+        73.933,
+        "Observação de sintomas"
+      ],
+      [
+        73.934,
+        76.284,
+        "Lesão no braço"
+      ],
+      [
+        76.285,
+        79.687,
+        "Retorno à unidade de saúde"
+      ],
+      [
+        79.688,
+        81.606,
+        "Trajeto na rua"
+      ],
+      [
+        81.607,
+        83.86,
+        "Toalha de uso pessoal"
+      ],
+      [
+        83.861,
+        91.4323,
+        "Resposta no celular"
+      ]
+    ]
+  },
+  "bronq4": {
+    "theme": "Caminho do ar",
+    "cover": [
+      "UM GRÃO DE MILHO",
+      "COMO FOI PARAR AQUI?",
+      35.396
+    ],
+    "duration": 82.1,
+    "shots": [
+      [
+        0,
+        1.4295,
+        "Bebê alcança o milho"
+      ],
+      [
+        1.43,
+        3.3405,
+        "Grão de milho em movimento"
+      ],
+      [
+        3.341,
+        11.8435,
+        "Bebê e milho"
+      ],
+      [
+        11.844,
+        25.7735,
+        "Corte da garganta e passagem para a traqueia"
+      ],
+      [
+        25.774,
+        36.1005,
+        "Milho nos brônquios"
+      ],
+      [
+        36.101,
+        46.3775,
+        "Radiografia de tórax"
+      ],
+      [
+        46.378,
+        53.6005,
+        "Câmera do broncoscópio"
+      ],
+      [
+        53.601,
+        55.3055,
+        "Monitor da broncoscopia"
+      ],
+      [
+        55.306,
+        57.3725,
+        "Imagem dentro do brônquio"
+      ],
+      [
+        57.373,
+        60.5335,
+        "Pinça alcançando o milho"
+      ],
+      [
+        60.534,
+        68.6025,
+        "Bebê e alimento"
+      ],
+      [
+        68.603,
+        76.2095,
+        "Pessoa pede ajuda"
+      ],
+      [
+        76.21,
+        82.0995,
+        "Equipe de socorro"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 3.18,
+        "digest": "a2af069ad60fdb4fd3e0c8a6014cd3493e541f97f648666975f5c166feaeeae9"
+      },
+      {
+        "start": 3.391,
+        "end": 4.837,
+        "digest": "c9c77de6f66ada1f95a71613045d06b5532f39157268541eb9a9c4f2c19fa90b"
+      },
+      {
+        "start": 5.048,
+        "end": 6.802,
+        "digest": "00cb616c42d0067c614b21c7deefb4d2715d12c568578ff2fe0087873fe8d28b"
+      },
+      {
+        "start": 7.013,
+        "end": 10.347,
+        "digest": "a7c4d36aac29d41b738b73fb5f00d3860fc1b208e27758397b8f797d9f05c37b"
+      },
+      {
+        "start": 10.558,
+        "end": 11.688,
+        "digest": "3e863eda5d0d4209dc2496e97bbd6ed1396582d1000f800fae798857bfd8040a"
+      },
+      {
+        "start": 11.899,
+        "end": 14.071,
+        "digest": "9b84426a8487ceaa3f8b15adab8b510c4dded4a2f332ebb7351d4af21947480a"
+      },
+      {
+        "start": 14.282,
+        "end": 18.334,
+        "digest": "f0d4264fc4ed8f9bc67c31a92762c45cedeee557895871654e8791f5efc5f370"
+      },
+      {
+        "start": 18.545,
+        "end": 20.837,
+        "digest": "c9885d55aad0b9d453e760ba5f69ef0b2b002622581b08354adb15ae0a5ceff1"
+      },
+      {
+        "start": 21.048,
+        "end": 22.211,
+        "digest": "6d57e8639310eebfdbd49c5fa3d9ff197f52487674e835c6b51b35b0b92698f7"
+      },
+      {
+        "start": 22.422,
+        "end": 23.546,
+        "digest": "458070ed1315e86fae6933ecb9b70f1f45c7001952720b46ec6bf7232601ab54"
+      },
+      {
+        "start": 23.82,
+        "end": 25.618,
+        "digest": "0a5df87fd20867d9932d448d596eee17b70a156f21eea9c22611b71f170ade65"
+      },
+      {
+        "start": 25.829,
+        "end": 29.053,
+        "digest": "7674ed455829398ba5c3f8fac0c8886dba31754b28f240c6f014fbaf855aab2a"
+      },
+      {
+        "start": 29.264,
+        "end": 31.196,
+        "digest": "fbc35231cb1fa6719291070e7ad35645aabe055c3bad475b9e1a0fd8727175a0"
+      },
+      {
+        "start": 31.407,
+        "end": 32.989,
+        "digest": "a94f81171855d3f8afb6dadbe577ef4df0d5fdbf6331327342db462d89afbeab"
+      },
+      {
+        "start": 33.2,
+        "end": 35.945,
+        "digest": "27643279e4fcd7f303df1d8b513cd50a3451cce26fb6ced96d256738268538bc"
+      },
+      {
+        "start": 36.156,
+        "end": 38.161,
+        "digest": "e48f1f9bc50714c8c2ba34495285738bd2c0e0b3c6b757affdeb9df842c99662"
+      },
+      {
+        "start": 38.372,
+        "end": 38.909,
+        "digest": "833b0f74a1a2d23c26fb372896a670f394a54e139696274264672498bf8631a3"
+      },
+      {
+        "start": 39.183,
+        "end": 41.15,
+        "digest": "b9cc55661d6593c0d436a39d2ad791f849154a6b7a77b85345da5f4841c45b84"
+      },
+      {
+        "start": 41.361,
+        "end": 44.282,
+        "digest": "24021dfa56e0728bbfb49c08e102d61f116966e71808dd9f56ef9f5085e9ecbd"
+      },
+      {
+        "start": 44.493,
+        "end": 46.222,
+        "digest": "9692faccfef00c486b9108907b6eabb4ad466f8b5f64edcfc0664978f6495800"
+      },
+      {
+        "start": 46.433,
+        "end": 49.092,
+        "digest": "74d48fe89590acf2233350054566d4aa44b9900928bcedd462f093f1826630d9"
+      },
+      {
+        "start": 49.302,
+        "end": 53.445,
+        "digest": "3abae40b7faf8816844cbd30760e8b8f7893e5f3c84b705aaadf5393ae760ba9"
+      },
+      {
+        "start": 53.656,
+        "end": 55.15,
+        "digest": "0bfbd017d36a3c785e644291a330c1b626e189ab95aa82c2f1262988b6299ed8"
+      },
+      {
+        "start": 55.361,
+        "end": 57.217,
+        "digest": "0b26f0be72ef8f60de5550869ecc652585d8f4f9bcab051a7e42a857515d743f"
+      },
+      {
+        "start": 57.428,
+        "end": 60.378,
+        "digest": "71ffcd5016e34bf81af22accd3040796b1f581c586fda96cb8f2aab1300c2c9b"
+      },
+      {
+        "start": 60.589,
+        "end": 61.891,
+        "digest": "fefd724cd1cfc1ea430b59e08bf5028dd3a94fda81d497b6cd9eac735037e188"
+      },
+      {
+        "start": 62.102,
+        "end": 65.5,
+        "digest": "c0e56036d7f2e0faaed5bc2a7cbd45422310432979a6257342df137ec9c8273a"
+      },
+      {
+        "start": 65.711,
+        "end": 68.447,
+        "digest": "35a058f46c562227cb385dfe87059521e55e3e51d2b597488e76f7d0a05e46ca"
+      },
+      {
+        "start": 68.658,
+        "end": 72.212,
+        "digest": "afa1c75ca11cc6fd529c93f574486807afd8b7877b3059dad5c8f9cdbcbfc507"
+      },
+      {
+        "start": 72.423,
+        "end": 76.059,
+        "digest": "16cce0304cad9d59bd8fd5396b0ef698393d7bb296faafa9b9cec4a5dbe8ca8f"
+      },
+      {
+        "start": 76.27,
+        "end": 77.93,
+        "digest": "2ebc450a7b3b52f5941a2ec3b8acc92d2329713e36ece14f6d6eb52e71fd1109"
+      },
+      {
+        "start": 78.204,
+        "end": 79.867,
+        "digest": "7e45869f30d28ec5716031187f201cc49bddbfa3029cbca74e220c131f863614"
+      },
+      {
+        "start": 80.078,
+        "end": 81.61,
+        "digest": "4c293419f252a76b289e660a06393c858028cb562fe32c5bc332b88457ebc1d2"
+      }
+    ]
+  },
+  "sol4": {
+    "theme": "Pele e sol",
+    "cover": [
+      "QUAL BRAÇO",
+      "O SOL MACHUCOU?",
+      0.781
+    ],
+    "duration": 65.16666666666667,
+    "shots": [
+      [
+        0,
+        9.8935,
+        "Comparação de braços na praia"
+      ],
+      [
+        9.894,
+        11.7705,
+        "Contato com a pele"
+      ],
+      [
+        11.771,
+        14.5815,
+        "Camadas da pele"
+      ],
+      [
+        14.582,
+        17.9025,
+        "Vaso sanguíneo dilatado"
+      ],
+      [
+        17.903,
+        20.0445,
+        "Ampliação de terminações nervosas"
+      ],
+      [
+        20.045,
+        23.0765,
+        "Marcas nos braços"
+      ],
+      [
+        23.077,
+        27.4745,
+        "Melanócito produz pigmento"
+      ],
+      [
+        27.475,
+        32.7325,
+        "Pigmento sobre o núcleo da célula"
+      ],
+      [
+        32.733,
+        37.6555,
+        "Detalhe da dupla hélice"
+      ],
+      [
+        37.656,
+        40.2765,
+        "Braços na praia"
+      ],
+      [
+        40.277,
+        41.5995,
+        "Detalhe do bronzeado"
+      ],
+      [
+        41.6,
+        45.8465,
+        "Cabine de bronzeamento"
+      ],
+      [
+        45.847,
+        47.8335,
+        "Protetor solar"
+      ],
+      [
+        47.834,
+        52.8715,
+        "Corte da pele"
+      ],
+      [
+        52.872,
+        54.5875,
+        "Creme de proteção"
+      ],
+      [
+        54.588,
+        58.0155,
+        "Cena na praia"
+      ],
+      [
+        58.016,
+        61.9675,
+        "Guarda-sol"
+      ],
+      [
+        61.968,
+        65.16617,
+        "Revelação dos braços"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 1.416,
+        "digest": "d1c73235cfc7719ed3887c84537957bd63e76125f3cecf6386c973ec9f0d3ba5"
+      },
+      {
+        "start": 1.69,
+        "end": 2.91,
+        "digest": "f6aa660a2d6f27997b9784e87d0d0923842650f74e355153fca6a4ca88a4f7e6"
+      },
+      {
+        "start": 3.184,
+        "end": 3.772,
+        "digest": "12053ab5c751e0b6b7d227262ca51634c13fea73132d199dd571c3951a87290f"
+      },
+      {
+        "start": 3.983,
+        "end": 5.134,
+        "digest": "dbcd15937eda05357f81d0a57771c31a397a4c00759f581ae4de9ebe3f5a1489"
+      },
+      {
+        "start": 5.408,
+        "end": 7.371,
+        "digest": "dba39732f5f24bd2070e836ce9bbbb70ecf6f54da881ac6ad5d76cb6e2ecb5a4"
+      },
+      {
+        "start": 7.582,
+        "end": 8.173,
+        "digest": "110fc14654f2f4522e76d1880ebaca27bce4bdca3dadaedc4706b3632dbdcb69"
+      },
+      {
+        "start": 8.447,
+        "end": 11.631,
+        "digest": "a8064ab207b1b37f03009ca40d66b5ba992ad5bab0812cfb47323bdcb89ab952"
+      },
+      {
+        "start": 11.842,
+        "end": 14.445,
+        "digest": "53d5005d688f582c4ec7eb2cf2f42fb46e1e59d8b2d8abd019e41e51d7e5a6ef"
+      },
+      {
+        "start": 14.656,
+        "end": 17.751,
+        "digest": "a7d43439e1de029b5aaf8a5447acad27f302794d5ec86ab8ac002768a8cd73dd"
+      },
+      {
+        "start": 17.962,
+        "end": 19.91,
+        "digest": "5961aecc2d0dd62283e36f89266ad00e1cc0b1ea4a4b545b7777d3690d3c55c4"
+      },
+      {
+        "start": 20.121,
+        "end": 21.56,
+        "digest": "3b52c7a009aa6ec045cf5eea548b3ec2e59141bb8e5dc72880920fc2293f82bc"
+      },
+      {
+        "start": 21.834,
+        "end": 22.934,
+        "digest": "e77b7be1ab77c8cc67fefbf8a894c528bde6c9dcf13a65f24a6e4592f2a48c20"
+      },
+      {
+        "start": 23.145,
+        "end": 25.517,
+        "digest": "0005bb15ad943f38f73d77261813f6ec21651050fe53a217e6644732e35ad85f"
+      },
+      {
+        "start": 25.728,
+        "end": 27.32,
+        "digest": "56be9202d741da6f6c5ee8a1a176e2561e348f5553cdad9ac84a653c244d0b45"
+      },
+      {
+        "start": 27.531,
+        "end": 30.529,
+        "digest": "869777c61f90f3a70a46014b5bd342f04098b453829e3c4d784a34231673b057"
+      },
+      {
+        "start": 30.74,
+        "end": 32.587,
+        "digest": "3a65c18862e3b0cbdee9f805686b33c095263a78dbb456996648124435545ed0"
+      },
+      {
+        "start": 32.798,
+        "end": 34.843,
+        "digest": "e8567da36d9c54b2f14c2e7f5a5c63a34b076123b827ebdfe707a959822fbd0f"
+      },
+      {
+        "start": 35.054,
+        "end": 37.515,
+        "digest": "29977e0f6654c6f0a5f76a688a42f14e13a5ed00f478f024793227c65cf0f9ee"
+      },
+      {
+        "start": 37.726,
+        "end": 40.124,
+        "digest": "2b94848f320782d0de69736300fb057656dbf62957380e3050a7c9e02aa3ab9b"
+      },
+      {
+        "start": 40.335,
+        "end": 41.381,
+        "digest": "196935ad2e7bd9aaec7d0c03737cd5748a328796cf7ab22b883f73ae431a1b11"
+      },
+      {
+        "start": 41.655,
+        "end": 42.981,
+        "digest": "9f432e85413176f343798ab49f3446d39fd3c80ba236c6e484abc493e46e9ea5"
+      },
+      {
+        "start": 43.255,
+        "end": 45.702,
+        "digest": "ffe05daa663bda37bc915d445e99775bdade380c148fc75c73f5abaef0afb3e8"
+      },
+      {
+        "start": 45.913,
+        "end": 47.684,
+        "digest": "aa53167c922bc1c083a0c6ab31296eb6d7af46fb3916aaa195eb647e3557d3b8"
+      },
+      {
+        "start": 47.895,
+        "end": 50.314,
+        "digest": "de740ab50a6c7e62d407376b8022da01e07488d694b0ddc53226b877883b8b40"
+      },
+      {
+        "start": 50.525,
+        "end": 52.738,
+        "digest": "11b613940ba6aca020f57976754e3ad2ca0f4977a069bd09e257b8d5e34a64ad"
+      },
+      {
+        "start": 52.949,
+        "end": 54.439,
+        "digest": "3638f81a8c9afa7ddfb5405520d222c19e1edb7435725ea46f0e94ba9dccc833"
+      },
+      {
+        "start": 54.65,
+        "end": 57.865,
+        "digest": "3207694bedc26c057731becd39e4e1d33e10bcbcad5efda7de02cbd402906613"
+      },
+      {
+        "start": 58.076,
+        "end": 61.816,
+        "digest": "e2baae7b626379cb3649e255aadc1ea738984cc2ee7a53c2b9773d41e6de015e"
+      },
+      {
+        "start": 62.027,
+        "end": 64.693,
+        "digest": "377f2c1821f4dcafd07bfcc9dd8b0fe8c9f7229c8d225ce559ae9f843b6af4d2"
+      }
+    ]
+  },
+  "gato4": {
+    "theme": "Animais e jardim",
+    "cover": [
+      "GATO E ROSA",
+      "O QUE TÊM EM COMUM?",
+      7.66
+    ],
+    "duration": 95.16666666666667,
+    "shots": [
+      [
+        0,
+        4.8975,
+        "Caroços em sequência no braço"
+      ],
+      [
+        4.898,
+        6.5585,
+        "Colônia de fungos"
+      ],
+      [
+        6.559,
+        15.9435,
+        "Gato e rosa lado a lado"
+      ],
+      [
+        15.944,
+        19.6375,
+        "Pele em corte"
+      ],
+      [
+        19.638,
+        23.9915,
+        "Arranhão na pele"
+      ],
+      [
+        23.992,
+        26.3265,
+        "Detalhe do tecido"
+      ],
+      [
+        26.327,
+        28.7935,
+        "Ampliação do fungo"
+      ],
+      [
+        28.794,
+        53.8135,
+        "Braço e lesões"
+      ],
+      [
+        53.814,
+        57.5875,
+        "Camadas da pele"
+      ],
+      [
+        57.588,
+        62.4115,
+        "Articulação"
+      ],
+      [
+        62.412,
+        65.5495,
+        "Defesas do organismo"
+      ],
+      [
+        65.55,
+        67.1785,
+        "Detalhe do braço"
+      ],
+      [
+        67.179,
+        70.4365,
+        "Tratamento"
+      ],
+      [
+        70.437,
+        74.7145,
+        "Clínica veterinária"
+      ],
+      [
+        74.715,
+        78.0995,
+        "Pele do antebraço"
+      ],
+      [
+        78.1,
+        82.1605,
+        "Lavagem da região"
+      ],
+      [
+        82.161,
+        84.1855,
+        "Unidade de saúde"
+      ],
+      [
+        84.186,
+        88.2615,
+        "Evolução no braço"
+      ],
+      [
+        88.262,
+        89.1265,
+        "Consulta médica"
+      ],
+      [
+        89.127,
+        92.5085,
+        "Gato e espinho de rosa"
+      ],
+      [
+        92.509,
+        94.1632,
+        "Retorno à consulta"
+      ],
+      [
+        94.1637,
+        95.16617,
+        "Braço com caroços"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 2.641,
+        "digest": "037642e093533f8783307bca75f85ec85aa1bd343d7b71c2195e69d94c468ea7"
+      },
+      {
+        "start": 2.915,
+        "end": 6.407,
+        "digest": "18b0a6cfbe1566c69416d46067320395149fdc4f98990498deac3d4411f367a3"
+      },
+      {
+        "start": 6.618,
+        "end": 9.042,
+        "digest": "40affa2301a259a04e6a1b28369c7e0f606019b69889e3bc3df2bc948f9bb4e0"
+      },
+      {
+        "start": 9.253,
+        "end": 10.226,
+        "digest": "48427cf54ef51ff946c5e0102ac2d8c7013f6790473555a8f71ae53122c49e36"
+      },
+      {
+        "start": 10.5,
+        "end": 11.662,
+        "digest": "27c06557c3574302cfebe4a9dfe2007a034d4742ee803905f15cecb28faaf1c2"
+      },
+      {
+        "start": 11.936,
+        "end": 12.437,
+        "digest": "4c9457761f41dbdd3c6c025ed35cd9b021cd6240241b1dfe4d6b8b356eed1e21"
+      },
+      {
+        "start": 12.648,
+        "end": 15.792,
+        "digest": "ea2eadf658ddb9e1118eb0c324d9b8315404eb3d25115f6f9ef6784dba9c2530"
+      },
+      {
+        "start": 16.003,
+        "end": 19.486,
+        "digest": "28470787b3d61e1fb1f1957e24801fd77da968d3e4a6583bf92b3d4c9d8c6e5c"
+      },
+      {
+        "start": 19.697,
+        "end": 23.84,
+        "digest": "fc2abb3300b42c0e092f5f45c84cf4e6e3076131aa27fbdd8b2d7becb6da30c8"
+      },
+      {
+        "start": 24.051,
+        "end": 26.175,
+        "digest": "4b868896280c1bdb6451cee29af78c399923b934b1f0dadef8dfc102b7be906d"
+      },
+      {
+        "start": 26.386,
+        "end": 28.642,
+        "digest": "1470d98f16a7108ae6fd9e86782407f1d0dbe5078f752d89eb6603dd12f764cf"
+      },
+      {
+        "start": 28.853,
+        "end": 31.103,
+        "digest": "136c7ef64b1d9810166b536844307eee5bd50286988a25fe7c23cfa70452a517"
+      },
+      {
+        "start": 31.314,
+        "end": 32.72,
+        "digest": "aff67656cc53ee4e2ba068c8866131e691e20b0769c417fab720c792c5b59834"
+      },
+      {
+        "start": 32.931,
+        "end": 33.872,
+        "digest": "93191989303705b62f1cc694a2e93c111cef7bb73b00e6dba6fe5d6d535fe40e"
+      },
+      {
+        "start": 34.083,
+        "end": 35.468,
+        "digest": "f2b5303b9938b127ddf957e82680909e4075fb5c29d6b1a9d7c99ac024d764f4"
+      },
+      {
+        "start": 35.679,
+        "end": 38.451,
+        "digest": "e0497960aa12f1136d7ef58622d5f4dbe3412f7701ff0c972f48359e6c3b7153"
+      },
+      {
+        "start": 38.662,
+        "end": 40.208,
+        "digest": "85cb426456a5509d24698d49bb4ffb84c9ac4e1e7ce239556400b4ad07709ea9"
+      },
+      {
+        "start": 40.482,
+        "end": 41.641,
+        "digest": "bd25c916edf5c8da140bc4036142567cdf0f9201a479c7a9eb10ca3de1ee3167"
+      },
+      {
+        "start": 41.852,
+        "end": 43.6,
+        "digest": "a78219c895e0b05161b0ddd402a37137d4c43cc21dfc24d9633b2e9b937165dc"
+      },
+      {
+        "start": 43.811,
+        "end": 45.568,
+        "digest": "06d7a7be8a4daa0c630ce7a90111cc4473aa9f6192bcd62fcb25be91b963344a"
+      },
+      {
+        "start": 45.779,
+        "end": 47.936,
+        "digest": "20d4c2d2471deabe41f2d1a27fb49ca97efb8cb1751409d9110cc10d0d4074c8"
+      },
+      {
+        "start": 48.147,
+        "end": 49.394,
+        "digest": "5909b83b3b88b3bbd36a1fe904ad6ca39c5f19e9294fab37092f74da5d100bff"
+      },
+      {
+        "start": 49.605,
+        "end": 50.318,
+        "digest": "3b3949bad5c8634f93317ac2b65fbdcf4a24a5d87b9fbeb6a5121972b7549059"
+      },
+      {
+        "start": 50.592,
+        "end": 52.233,
+        "digest": "d2b89cf64301938309c8e541962df7d94d96ed842f82095ba3f937a8d81c5191"
+      },
+      {
+        "start": 52.444,
+        "end": 53.662,
+        "digest": "d7555a777fa96a0c081197415f9e3f99d152ca869a85482fafc20d54e7fbcd03"
+      },
+      {
+        "start": 53.873,
+        "end": 57.436,
+        "digest": "61470c9e8e5fb3f8e0e591b5ec5c943c45c49ffc7df4e0c23fc785e280479170"
+      },
+      {
+        "start": 57.647,
+        "end": 60.418,
+        "digest": "464b01540fe2301b7a60629a0804cbca881c6836b616895f35f6ec8f419f2e06"
+      },
+      {
+        "start": 60.629,
+        "end": 62.26,
+        "digest": "0e160bb1577cfe7811ee992cfe7fbd9c9d357db97db6bf791a054e5780b2b312"
+      },
+      {
+        "start": 62.471,
+        "end": 65.398,
+        "digest": "1ce8650591339fc9726ef1cac3debb0279710c1f11297c72d557656099c7fe2a"
+      },
+      {
+        "start": 65.609,
+        "end": 67.027,
+        "digest": "dfdcaa4833591ed28c48012b4b76f1fcafef6264a8b01be29a62e3439075035e"
+      },
+      {
+        "start": 67.238,
+        "end": 70.285,
+        "digest": "dc2df51c1973a42a1e60cc496e83738389003f557db119dd673ac3c2a7a78045"
+      },
+      {
+        "start": 70.496,
+        "end": 71.902,
+        "digest": "31ee5bd42a806a137d119ad13660efdf1728056661af9baabd09245d929f6c8d"
+      },
+      {
+        "start": 72.113,
+        "end": 74.563,
+        "digest": "c7d0bcae6fe8970896db1c50171d10400fdabb200615c91f0026d2a30d06f883"
+      },
+      {
+        "start": 74.774,
+        "end": 77.948,
+        "digest": "291d5ac30917bc9cc4dcb3310372afdca25376f711e5c4e22e94d2bf3fb4581b"
+      },
+      {
+        "start": 78.159,
+        "end": 82.009,
+        "digest": "8f7ab6a9f2193328b872bc04c217e4a7a215a9264c64ec201c9770abd13f877b"
+      },
+      {
+        "start": 82.22,
+        "end": 84.034,
+        "digest": "0cbf48f950c686ed64b6ae744602c6dff7339840a6c0ecb360f714e149da9d3f"
+      },
+      {
+        "start": 84.245,
+        "end": 88.11,
+        "digest": "84542bb855bb3deccfbd7985c7a3eb15103739c4e4750112c003d09a7990c8cd"
+      },
+      {
+        "start": 88.321,
+        "end": 92.356,
+        "digest": "ef12e09925a1e2089c4089a795aa56f50d0f24faf03a5f91f117a70bc6b20922"
+      },
+      {
+        "start": 92.568,
+        "end": 94.686,
+        "digest": "f4654c7505a3e84fbb9927e157912be644853e46c1e808bb88ee6bd7dbec917c"
+      }
+    ]
+  },
+  "fio4": {
+    "theme": "Piolho e contato",
+    "cover": [
+      "PIOLHOS",
+      "POR QUE VOLTAM?",
+      0.21
+    ],
+    "duration": 78.66666666666667,
+    "shots": [
+      [
+        0,
+        12.3225,
+        "Ovo no fio de cabelo"
+      ],
+      [
+        12.323,
+        15.7345,
+        "Comparação de fios e lêndea"
+      ],
+      [
+        15.735,
+        21.5335,
+        "Crianças próximas"
+      ],
+      [
+        21.534,
+        24.9845,
+        "Piolho atravessa de um fio para outro"
+      ],
+      [
+        24.985,
+        29.5105,
+        "Ampliação das patas"
+      ],
+      [
+        29.511,
+        35.3645,
+        "Crianças e contato"
+      ],
+      [
+        35.365,
+        38.4365,
+        "Dois fios se aproximam"
+      ],
+      [
+        38.437,
+        40.6855,
+        "Crianças brincando"
+      ],
+      [
+        40.686,
+        46.2905,
+        "Lente sobre o cabelo"
+      ],
+      [
+        46.291,
+        52.2935,
+        "Crianças próximas"
+      ],
+      [
+        52.294,
+        55.6675,
+        "Inspeção do couro cabeludo"
+      ],
+      [
+        55.668,
+        57.7135,
+        "Visão das crianças"
+      ],
+      [
+        57.714,
+        61.1735,
+        "Cabelo em detalhe"
+      ],
+      [
+        61.174,
+        62.8215,
+        "Cabeças em contato"
+      ],
+      [
+        62.822,
+        67.2505,
+        "Pente fino nos fios"
+      ],
+      [
+        67.251,
+        71.4195,
+        "Alerta de produto"
+      ],
+      [
+        71.42,
+        78.66617,
+        "Fechamento no fio de cabelo"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 1.372,
+        "digest": "38fcd306edef2851c8bfb8e5345fbca197970d16c969b58e84ff46d883f4dcda"
+      },
+      {
+        "start": 1.583,
+        "end": 2.988,
+        "digest": "f806741ec88d5284da0d42f9344e31e20669dd8578321d4975888469a161b867"
+      },
+      {
+        "start": 3.262,
+        "end": 4.976,
+        "digest": "7a2d1cf67e3a22d61fedff09e3a441768dd8901219355168205238a46efc2c01"
+      },
+      {
+        "start": 5.187,
+        "end": 6.757,
+        "digest": "89b1445eb21929a7b6e3079d95cfce5d27bada9bd53f606bbdb8bd1f13222052"
+      },
+      {
+        "start": 6.968,
+        "end": 9.455,
+        "digest": "b7d063fedc2d54d8d878763ab19ce204b84bb358174d4abf7c9a4a441a47574d"
+      },
+      {
+        "start": 9.666,
+        "end": 12.145,
+        "digest": "b2399e16960f6f61aee27653e4f9e42be2af90788243a1ee773d8540389d2819"
+      },
+      {
+        "start": 12.356,
+        "end": 14.08,
+        "digest": "e529955db85b0e1ee584e4107e7935da172a5d9cfc7f227048c35a3a2c33ca3d"
+      },
+      {
+        "start": 14.354,
+        "end": 15.494,
+        "digest": "0675dfbd66b5ea654061f79e1e64a58ef939f237e67ee0c8167d7eabcba3a0ca"
+      },
+      {
+        "start": 15.768,
+        "end": 17.528,
+        "digest": "8860970d6ab0d88ce91a8facf01478a5c21795327d4a7c94c6715920e9810642"
+      },
+      {
+        "start": 17.803,
+        "end": 19.275,
+        "digest": "6a083c4f3d1afcc80ac6b6502ebce6cf9563b664286f50d27f6d0ca736fca8a8"
+      },
+      {
+        "start": 19.486,
+        "end": 21.293,
+        "digest": "f60fff351cca3baac40be2ad73fafb3f197a82b1257ff28c3c6278b0238b9444"
+      },
+      {
+        "start": 21.567,
+        "end": 22.847,
+        "digest": "0ebe78ea691e45bfafb922d2a6f4312c7867cbc835acb205b0f825af975bd517"
+      },
+      {
+        "start": 23.058,
+        "end": 24.807,
+        "digest": "fe2aeb28d887f85d374a622a42737155fc78292a393a2201667e5564f72526e1"
+      },
+      {
+        "start": 25.018,
+        "end": 27.246,
+        "digest": "f806d147134129836b6b763fba9d2409a5cd0fd64c48adeb4e61f72f29037ed0"
+      },
+      {
+        "start": 27.457,
+        "end": 29.333,
+        "digest": "002a0fd105b51d9b088b70f78b3a51bf9205dc5bea70494a1a9482efef04f4c3"
+      },
+      {
+        "start": 29.544,
+        "end": 31.657,
+        "digest": "f37dcbe76952f6d82a6b5bcca1e8eaa147977e925c475bf8a0f92f5a676d7533"
+      },
+      {
+        "start": 31.868,
+        "end": 35.187,
+        "digest": "07f80dab46d4c44d2c6a96f6f321a2039cda0b8a3eb5ac44a27632b86264d1c5"
+      },
+      {
+        "start": 35.398,
+        "end": 38.259,
+        "digest": "d200d79070ea3133c8dde3bef466abdc45cf5606f2056c9f7ac0132b038b7b85"
+      },
+      {
+        "start": 38.47,
+        "end": 40.508,
+        "digest": "0d37b55c6f0a8a46e0d181cd725fd265a97076bdb28e4690884140cc9295c61e"
+      },
+      {
+        "start": 40.719,
+        "end": 43.699,
+        "digest": "d227d77b4495f5d868600bc31d1fdd79a24152bde135c6794199a4c8a51cb62e"
+      },
+      {
+        "start": 43.91,
+        "end": 46.05,
+        "digest": "be9579d9910a2c07e80fe3bc7b66e185a6525b665b88b3b0830f1517930f51a8"
+      },
+      {
+        "start": 46.324,
+        "end": 48.045,
+        "digest": "3694e658579d7618bbe206604ba7bbc8756768b75c1ea1212b2b4b3338fe5ce7"
+      },
+      {
+        "start": 48.256,
+        "end": 52.116,
+        "digest": "ac760220597058edacf4dd53c887cea0c22a06d4829ac324e8e50285ef727082"
+      },
+      {
+        "start": 52.327,
+        "end": 55.49,
+        "digest": "aa36437ebf158c62a946e2e8b5d8cdab0a9d63a64f9f1d0d3efa738305b31f9b"
+      },
+      {
+        "start": 55.701,
+        "end": 57.536,
+        "digest": "c053ae8de0f5d17a2cf53d6ec084c3ce7b87991ff9da69fd7cd19c6f20885b8e"
+      },
+      {
+        "start": 57.747,
+        "end": 58.807,
+        "digest": "574cc30e8d7b335b2817796254d8d09cdbe0fc5cbd44a1c974114588ec2d04d5"
+      },
+      {
+        "start": 59.081,
+        "end": 60.996,
+        "digest": "5db2b1016faba46835db7d2ccd83bb92c08da0b9479d4a8f0a5a65915ed84994"
+      },
+      {
+        "start": 61.207,
+        "end": 62.644,
+        "digest": "f9f882f7384119314bcc668b45aab2153d31f712572d98f2671486023ba43dca"
+      },
+      {
+        "start": 62.855,
+        "end": 65.354,
+        "digest": "30ff1509805a4e11085f9f1e90b814de6eee55c0f5a84d7d56e38562330f52ee"
+      },
+      {
+        "start": 65.565,
+        "end": 67.073,
+        "digest": "61fc951b8d3a5ea6fd803a6f7d7e7046023fcdfe6e057e6c3631c3ea1306d7ca"
+      },
+      {
+        "start": 67.284,
+        "end": 69.691,
+        "digest": "e38081b20f944b9d2249737851428837df8faa1a90a99715929874ea183345a3"
+      },
+      {
+        "start": 69.902,
+        "end": 71.242,
+        "digest": "1ef1d88060460bd8261df4dd7aafa6c6d1feeca682a9b6c02d196cbd398096e1"
+      },
+      {
+        "start": 71.453,
+        "end": 73.6,
+        "digest": "ac085f88380c259cfd8b6fea9050f51d02d189b40fddcb6f5349b336dcd8f188"
+      },
+      {
+        "start": 73.874,
+        "end": 76.03,
+        "digest": "27d5e0a2007f00a926870dbb89862314dfda48031ae345a5f841088bc2c164db"
+      },
+      {
+        "start": 76.241,
+        "end": 78.202,
+        "digest": "20140fdf60a49a51294ed4c173f07acca4631f34a737af5d4501314c500b137f"
+      }
+    ]
+  },
+  "sinal4": {
+    "theme": "Fome e saciedade",
+    "cover": [
+      "A CANETA",
+      "TIRA A FOME?",
+      0.93
+    ],
+    "duration": 64.23333333333333,
+    "shots": [
+      [
+        0,
+        1.7305,
+        "Caneta em consultório"
+      ],
+      [
+        1.731,
+        3.8135,
+        "Prato e garfo"
+      ],
+      [
+        3.814,
+        9.5995,
+        "Estômago em corte"
+      ],
+      [
+        9.6,
+        12.7045,
+        "Pessoa à mesa"
+      ],
+      [
+        12.705,
+        17.7175,
+        "Parede do tubo digestivo"
+      ],
+      [
+        17.718,
+        20.4085,
+        "Sinais de saciedade"
+      ],
+      [
+        20.409,
+        27.8195,
+        "Relógio e duração"
+      ],
+      [
+        27.82,
+        29.2825,
+        "Volta ao consultório"
+      ],
+      [
+        29.283,
+        37.4535,
+        "Receptores em detalhe"
+      ],
+      [
+        37.454,
+        40.1965,
+        "Sinal chega ao cérebro"
+      ],
+      [
+        40.197,
+        44.3395,
+        "Jantar"
+      ],
+      [
+        44.34,
+        48.2545,
+        "Balança"
+      ],
+      [
+        48.255,
+        51.6705,
+        "Comunicação entre órgãos"
+      ],
+      [
+        51.671,
+        60.6425,
+        "Sistema digestivo"
+      ],
+      [
+        60.643,
+        64.23283,
+        "Caneta e consultório"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 3.594,
+        "digest": "812c362612634e85481178d1e27b65cfe529abad9584114c1f594208730f385b"
+      },
+      {
+        "start": 3.868,
+        "end": 5.211,
+        "digest": "fecc2bb6162d700b73bdb394d682b3f1dee6c52c79747d695a2634d661cb7650"
+      },
+      {
+        "start": 5.485,
+        "end": 6.853,
+        "digest": "8fe3654ae23c079abfb7d94ce73ed8764d43c60376ac03922b61522a13ddfb54"
+      },
+      {
+        "start": 7.064,
+        "end": 9.444,
+        "digest": "f4e00ca5bb925a4780430efa9081ffe5868abd78160f832e272db95a5accaaed"
+      },
+      {
+        "start": 9.654,
+        "end": 12.548,
+        "digest": "271af4071e51ab79b7b114c9c268fb862677deab72148f044a222a350c153cc5"
+      },
+      {
+        "start": 12.759,
+        "end": 17.561,
+        "digest": "0a9715078e0b9cf4e7862981d4bc908c716cb71fbdcb878044a1d9efbc99c247"
+      },
+      {
+        "start": 17.772,
+        "end": 20.252,
+        "digest": "b22c6631ddfc3ce0c6d856aaa9d231e79f125435c12541658598cd2f679a8c37"
+      },
+      {
+        "start": 20.463,
+        "end": 21.456,
+        "digest": "0fabfdf6e06256823d6de0e9d0a05e7b1919708ad0823a3058f842a45a9f78e2"
+      },
+      {
+        "start": 21.667,
+        "end": 25.183,
+        "digest": "45a6aac4e321156b33f31ed1d22a5c88164df1fc9fca671f0ee6030c3b3bdd1c"
+      },
+      {
+        "start": 25.394,
+        "end": 27.6,
+        "digest": "e1c306e84ada37d0a9b69d105a143d8d7e06c5424db90072fbe5882e907b2962"
+      },
+      {
+        "start": 27.874,
+        "end": 29.126,
+        "digest": "cffc030f20cc486b6ac6c28e64b5ad1fc108a9f0aaedb9dacfcc8285c80d2284"
+      },
+      {
+        "start": 29.337,
+        "end": 33.8,
+        "digest": "238e581147c95e29c29dfc7526d2fb97f23de5810fefc39c60ab71389e3ac95f"
+      },
+      {
+        "start": 34.01,
+        "end": 37.298,
+        "digest": "45061926c97597788323a8fc14a0cb2364269318ca6ccaaa5609953ec5d8de9b"
+      },
+      {
+        "start": 37.508,
+        "end": 40.04,
+        "digest": "526dcca6deb257b87615e65f1ba8cdb35d9c34eadbccf029f51e6b112fc3a747"
+      },
+      {
+        "start": 40.251,
+        "end": 41.341,
+        "digest": "d2b73d3f772b23b8073149765c7020ff97e409ce17c8d8ca2bc89bf72e47dca6"
+      },
+      {
+        "start": 41.615,
+        "end": 44.183,
+        "digest": "814204cab742837d87d85e4e7fd105cae855a502bd1cdf5d96bc3518d88554f1"
+      },
+      {
+        "start": 44.394,
+        "end": 48.098,
+        "digest": "ea2f2ba66c0071999889106e98214ad43e6c8f0c1a4eddf94048bedfb695e077"
+      },
+      {
+        "start": 48.309,
+        "end": 51.514,
+        "digest": "0cefa8d0d2a7922268ef98abed43e42ae80808b3cf79b178e2016410ef0a3ff0"
+      },
+      {
+        "start": 51.725,
+        "end": 53.84,
+        "digest": "ce27a9c9aa38392647a32be6b65312fd6c2e64bd8b282806d4714596541b1a9e"
+      },
+      {
+        "start": 54.051,
+        "end": 57.097,
+        "digest": "2bb1fd2546e2cc5d339b85c1b93d67ec492aabecde92a43ab6bd3726ed69bdef"
+      },
+      {
+        "start": 57.308,
+        "end": 60.486,
+        "digest": "ce0ced0f47f13150c4c5f6d4d2a5ea829a50c187d5a0fc023c5ef26fd743c4fd"
+      },
+      {
+        "start": 60.697,
+        "end": 63.752,
+        "digest": "2ae2ca716dcaffd4ad17a67b7953f0def5df31c65bb406fbd3f1a9cdbd6a7e8b"
+      }
+    ]
+  },
+  "vac4": {
+    "theme": "Vacina e acesso",
+    "cover": [
+      "VACINA DA MPOX",
+      "E se o posto não tiver?",
+      1.315
+    ],
+    "duration": 87.86666666666666,
+    "shots": [
+      [
+        0,
+        4.0085,
+        "Tempo após contato"
+      ],
+      [
+        4.009,
+        6.9125,
+        "Posto de saúde"
+      ],
+      [
+        6.913,
+        16.5895,
+        "Rede de atendimento"
+      ],
+      [
+        16.59,
+        24.4775,
+        "Mensagem no celular"
+      ],
+      [
+        24.478,
+        27.3935,
+        "Caminho até a unidade"
+      ],
+      [
+        27.394,
+        30.5475,
+        "Contato direto com lesão na pele"
+      ],
+      [
+        30.548,
+        33.9485,
+        "Consulta"
+      ],
+      [
+        33.949,
+        37.0185,
+        "Perguntas no atendimento"
+      ],
+      [
+        37.019,
+        48.1935,
+        "Calendário de atendimento"
+      ],
+      [
+        48.194,
+        49.2745,
+        "Aproximação ao vírus"
+      ],
+      [
+        49.275,
+        52.6415,
+        "Interior da partícula viral"
+      ],
+      [
+        52.642,
+        58.4405,
+        "Duas partículas em comparação"
+      ],
+      [
+        58.441,
+        63.5995,
+        "Defesa do organismo"
+      ],
+      [
+        63.6,
+        64.7895,
+        "Tempo na ampulheta"
+      ],
+      [
+        64.79,
+        70.5795,
+        "Observação de sinais"
+      ],
+      [
+        70.58,
+        72.9405,
+        "Manchas no braço"
+      ],
+      [
+        72.941,
+        76.3935,
+        "Unidade de atendimento"
+      ],
+      [
+        76.394,
+        78.3125,
+        "Trajeto na rua"
+      ],
+      [
+        78.313,
+        80.6155,
+        "Toalha de uso pessoal"
+      ],
+      [
+        80.616,
+        87.86617,
+        "Tela de mensagem"
+      ]
+    ],
+    "timeline": [
+      {
+        "start": 0.095,
+        "end": 1.887,
+        "digest": "39445d9305a9528ed396544bacaca650d7f716d2ca766e9d5c017233d63b7230"
+      },
+      {
+        "start": 2.098,
+        "end": 3.794,
+        "digest": "08355c5e8c5728b0f06ee6b5c4062da4a0e1f2b9162b06918df4a45b1a0f8092"
+      },
+      {
+        "start": 4.068,
+        "end": 5.436,
+        "digest": "0082068051c308576b72f7deb50204a85acd723515661ef1f0ded4679d1755c1"
+      },
+      {
+        "start": 5.648,
+        "end": 6.761,
+        "digest": "8cb6daf91061d269995b0cecae7a8505a58d725bc80de2c221eb2d87343d005b"
+      },
+      {
+        "start": 6.972,
+        "end": 9.156,
+        "digest": "b728b7a1dd0c6bdf8dbb45d7d118c324cbe824044244d5c1d5bb26adff5b82aa"
+      },
+      {
+        "start": 9.368,
+        "end": 12.358,
+        "digest": "0f28f421230df86580414d03c3b61614794cbd8697bf28e12abe39dabc059a05"
+      },
+      {
+        "start": 12.569,
+        "end": 16.438,
+        "digest": "dff3061b396a1e98785da324aa97636f15ddbe05af25b0e6705cc37838082e7e"
+      },
+      {
+        "start": 16.649,
+        "end": 17.832,
+        "digest": "a876a1b09c0473380e1d6e2c325427dac9c2bc7176d3f27c906bdbf66b062e65"
+      },
+      {
+        "start": 18.043,
+        "end": 19.489,
+        "digest": "878eb28ab663db7a844963f9f586b95fead440e83bea8e3fba31a6289813847e"
+      },
+      {
+        "start": 19.7,
+        "end": 21.636,
+        "digest": "9eaac2b43843139160ef3030f931c8eb99d26876eb96cf6eb352e2381c218f44"
+      },
+      {
+        "start": 21.847,
+        "end": 23.315,
+        "digest": "f56103e5855e1f2f8f16ce069696db8f9be4d3c7a3e1f39cf4f78fc79d20a8cd"
+      },
+      {
+        "start": 23.589,
+        "end": 24.326,
+        "digest": "0c9fc7655b1a14b160826092623aa4597a9b9ed046ee60c08bd0ebf81c633918"
+      },
+      {
+        "start": 24.537,
+        "end": 25.449,
+        "digest": "4f6c772a482e3b2eb312715746e22c3fadc57781ff8fcaab4bd78c22feeb6519"
+      },
+      {
+        "start": 25.723,
+        "end": 27.179,
+        "digest": "3ffb7f1ea0b3d637505ea91d4f3f73b75ea5151df24f2b93649ab17409164483"
+      },
+      {
+        "start": 27.453,
+        "end": 30.333,
+        "digest": "501c85d74acc7707527a756cbc92dd1d26626500c42255d28494ba1e1c81303a"
+      },
+      {
+        "start": 30.607,
+        "end": 33.797,
+        "digest": "849eb7aa089cf1329797744eb5ba5f10e17ad455159ba0ad71b6fa2bfc5bf993"
+      },
+      {
+        "start": 34.008,
+        "end": 36.867,
+        "digest": "3cd41de995515f80d9b2b992dfdd01253a470848748e8c1d91d3dae303e3d06d"
+      },
+      {
+        "start": 37.078,
+        "end": 41.362,
+        "digest": "0a1cc85e5f55fcb7bb28882d29d8fb845eb0e3a77682870f8d41157c95171b56"
+      },
+      {
+        "start": 41.573,
+        "end": 42.434,
+        "digest": "c4efddba35dfe4f57e08de9ca4712a6ac99a02bf2e4ec3d8fbf30bec394d710e"
+      },
+      {
+        "start": 42.708,
+        "end": 48.042,
+        "digest": "f9afbe4581123f5565aa3cf4e658f9f9324d79cd1b04e0ddd9b2c2e42b59044b"
+      },
+      {
+        "start": 48.253,
+        "end": 49.357,
+        "digest": "6633748473d9867d8a6c1e6eac1b70530bc0d0bfc8349d83d267d304e1dedcb5"
+      },
+      {
+        "start": 49.631,
+        "end": 52.49,
+        "digest": "f5a41bf8df49a85cd58cbf5fb554fca6dc65c34d47baff714f9f39af89554b2c"
+      },
+      {
+        "start": 52.701,
+        "end": 55.426,
+        "digest": "74842c59d6045735d39ffdbd474b91a7c9f21023d0f24476535cd82c5ea78b3f"
+      },
+      {
+        "start": 55.637,
+        "end": 58.289,
+        "digest": "fab2c18da3c3fc0d97d22ecc60dfed0be00915dc0af7da06415903674af005a8"
+      },
+      {
+        "start": 58.5,
+        "end": 61.021,
+        "digest": "a70ddf73deef59ea15a015c8464d5c7259d6e01a7948ce0fa5dd3e44bdba2e3e"
+      },
+      {
+        "start": 61.232,
+        "end": 63.448,
+        "digest": "ecb6973a999015b2f6c2d3f9e386a31a68521386e6533ce63ce696e69eb25491"
+      },
+      {
+        "start": 63.659,
+        "end": 64.638,
+        "digest": "8bb66109036e30aa9ab5f24a786ea3e3ca5f5806611d58cc9be21401b7a9bfeb"
+      },
+      {
+        "start": 64.849,
+        "end": 66.152,
+        "digest": "2a9ed8e2361633f5d5296b49672257a3a2071671391aefa0498432026102ca72"
+      },
+      {
+        "start": 66.426,
+        "end": 70.428,
+        "digest": "415e41bafbc3f71c5a23982550d9e3ec5cf2c207a3e32e76cf3bc31594ec91fc"
+      },
+      {
+        "start": 70.639,
+        "end": 72.726,
+        "digest": "cf078abe99b7c59bd4c9dbb0ce5791873dc6baff9fa3fa36aa69734907aa4cb7"
+      },
+      {
+        "start": 73.0,
+        "end": 76.242,
+        "digest": "00712d28b7b581ee254f248442e9e65a9fbc4cba175fecb7659d4c1c0a28cde3"
+      },
+      {
+        "start": 76.453,
+        "end": 80.464,
+        "digest": "dd2053b54c43fbf32e5e67a851f2dd5602d3848c91e6181b6c7988083dd2d602"
+      },
+      {
+        "start": 80.675,
+        "end": 81.303,
+        "digest": "d4123f1f53e356246f80cff9ad747c1f689ddfb9ae6ee6b41385f137dfccfd78"
+      },
+      {
+        "start": 81.514,
+        "end": 84.212,
+        "digest": "e01bc9b2b6d36057a94a6d489eb1dd277d18b40e0d08350471a4aa29682fc4af"
+      },
+      {
+        "start": 84.423,
+        "end": 87.385,
+        "digest": "8bb9a7220395b29453d18d03958afac46bd9146bede4162e267a1fba6a930dfa"
+      }
+    ]
+  }
+}
